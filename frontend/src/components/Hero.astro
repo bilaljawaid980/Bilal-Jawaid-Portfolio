@@ -23,9 +23,9 @@ const profile = (await import("../data/profile.json")).default;
         <div class="space-y-6">
           <div class="inline-block relative">
             <h1
-              class="text-display text-[clamp(4rem,12vw,7.5rem)] font-extrabold text-text-primary uppercase leading-none tracking-tight"
+              class="text-display text-[clamp(3rem,9vw,7rem)] font-extrabold text-text-primary uppercase leading-[0.9] tracking-tight"
             >
-              mz<span class="text-text-muted">__</span>
+              Bilal Jawaid<span class="text-text-muted">_</span>
             </h1>
           </div>
 
@@ -72,7 +72,7 @@ const profile = (await import("../data/profile.json")).default;
           </a>
 
           <a
-            href="https://linkedin.com/in/mmaaaaz"
+            href={profile.linkedinUrl}
             target="_blank"
             rel="noopener noreferrer"
             class="group border border-border-subtle/80 bg-bg-card/30 hover:border-text-secondary hover:bg-border-subtle/50 px-5 py-4 sm:py-3.5 text-mono text-xs uppercase tracking-widest text-text-secondary hover:text-text-primary transition-all duration-300 flex items-center justify-between gap-3 min-h-[44px]"

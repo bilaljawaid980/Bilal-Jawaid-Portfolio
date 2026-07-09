@@ -32,7 +32,7 @@ const profile = (await import("../data/profile.json")).default;
               </a>
 
               <a
-                href="https://linkedin.com/in/mmaaaaz"
+                href={profile.linkedinUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 class="group border border-border-subtle/60 bg-bg-card/20 hover:border-accent-subtle hover:bg-bg-card/60 px-6 py-4 text-center text-text-secondary hover:text-text-primary transition-all duration-300 flex items-center justify-between min-h-[44px]"
@@ -74,18 +74,18 @@ const profile = (await import("../data/profile.json")).default;
           <div class="flex flex-col justify-between">
             <div>
               <p class="text-text-tertiary text-mono text-xs uppercase tracking-widest mb-3">
-                © {currentYear} M. Maaz Uddin
+                © {currentYear} Bilal Jawaid
               </p>
               <p class="text-text-secondary text-sm mb-6 leading-relaxed max-w-sm">
                 Designed and built from scratch. Code is open source.
               </p>
               <a
-                href="https://github.com/mmaaaaz/portfolio"
+                href="https://github.com/bilaljawaid980"
                 target="_blank"
                 rel="noopener noreferrer"
                 class="inline-flex items-center gap-2 text-xs text-text-tertiary hover:text-text-secondary transition-colors duration-300 font-mono tracking-widest uppercase"
               >
-                <span class="border-b border-border-primary/50 pb-0.5">View Source</span>
+                <span class="border-b border-border-primary/50 pb-0.5">View GitHub</span>
                 <span class="text-text-muted">↗</span>
               </a>
             </div>

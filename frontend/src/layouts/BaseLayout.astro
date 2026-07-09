@@ -8,7 +8,6 @@ const { title, description = "Developer Portfolio" } = Astro.props;
 
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
-import VisitCounter from "../components/VisitCounter.astro";
 import "../styles/global.css";
 
 const profile = (await import("../data/profile.json")).default;
@@ -23,14 +22,14 @@ const structuredData = {
   "@type": "Person",
   name: profile.name,
   url: Astro.site?.toString(),
-  jobTitle: "Full Stack Web Developer",
+  jobTitle: "Blockchain Developer",
   description: profile.bio,
   address: {
     "@type": "PostalAddress",
     addressLocality: "Karachi",
     addressCountry: "Pakistan",
   },
-  sameAs: [profile.githubUrl, "https://linkedin.com/in/mmaaaaz"],
+  sameAs: [profile.githubUrl, profile.linkedinUrl],
 };
 ---
 
@@ -54,7 +53,7 @@ const structuredData = {
     <meta name="author" content={profile.name} />
     <meta
       name="keywords"
-      content="Full Stack Developer, Web Developer, React, Next.js, TypeScript, JavaScript, Node.js, Karachi, Pakistan"
+      content="Blockchain Developer, Solana Developer, Smart Contracts, Rust, Anchor, Tokenization, Web3, Karachi, Pakistan"
     />
     <meta name="theme-color" content="#09090b" />
     <link rel="canonical" href={canonicalURL} />
@@ -75,7 +74,7 @@ const structuredData = {
     <meta name="twitter:image" content={ogImageURL} />
 
     <!-- Structured Data -->
-    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(structuredData)} />
 
     <title>{title}</title>
 
@@ -94,7 +93,6 @@ const structuredData = {
       <slot />
     </main>
     <Footer />
-    <VisitCounter />
 
     <!-- Lenis Smooth Scroll (desktop only) -->
     <script>
@@ -104,8 +102,6 @@ const structuredData = {
         const lenis = new Lenis({
           duration: 1.2,
           easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-          smooth: true,
-          smoothTouch: false,
         });
 
         function raf(time: number) {

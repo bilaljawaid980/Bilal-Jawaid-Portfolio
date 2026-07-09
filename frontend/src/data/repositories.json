@@ -1,14 +1,13 @@
 [
   {
-    "name": "cozmik-engineering",
-    "description": "Official Wesbite for Cozmik Engineering",
-    "url": "https://github.com/mmaaaaz/cozmik-engineering",
-    "stars": 1,
+    "name": "REMORA",
+    "description": "Reliable Enhanced Memory-Oriented Recall Assistant for Independent Living",
+    "url": "https://github.com/bilaljawaid980/REMORA--A-Reliable-Enhanced-Memory-Oriented-Recall-Assistant-for-Independent-Living",
+    "stars": 0,
     "language": {
-      "name": "TypeScript"
+      "name": "Python"
     },
-    "lastUpdated": "2024-09-28T10:13:12Z",
-    "isPrivate": true,
-    "qualityScore": 35
+    "isPrivate": false,
+    "qualityScore": 100
   }
 ]
