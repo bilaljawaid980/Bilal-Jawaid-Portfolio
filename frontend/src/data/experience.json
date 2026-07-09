@@ -1,0 +1,31 @@
+[
+  {
+    "company": "BeencoLabs",
+    "role": "Junior Software Engineer",
+    "period": "Jan 2026 — Present",
+    "location": "Karachi, Pakistan",
+    "highlights": [
+      "Built Fracks, Pakistan’s first real-world asset tokenization platform on Solana, and authored smart contracts for asset tokenization and fractional ownership.",
+      "Built a real-time Solana transaction indexer for Degenter.io, enabling on-chain data parsing for the platform launch.",
+      "Engineered a ZigChain node mesh using K3s, Jenkins, ArgoCD, and Docker, with CI/CD and load balancing across four live production RPC endpoints."
+    ]
+  },
+  {
+    "company": "Pakistan International Airlines",
+    "role": "AI Intern",
+    "period": "Jul 2025 — Aug 2025",
+    "location": "Karachi, Pakistan",
+    "highlights": [
+      "Built a Python employee activity monitoring system that automatically captured screenshots when unauthorized tab or website switches were detected."
+    ]
+  },
+  {
+    "company": "NCL-NED",
+    "role": "Data Science Intern",
+    "period": "Feb 2024 — Mar 2024",
+    "location": "Karachi, Pakistan",
+    "highlights": [
+      "Preprocessed, cleaned, and visualized raw datasets to surface insights for analytical decision-making."
+    ]
+  }
+]
